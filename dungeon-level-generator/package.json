@@ -1,0 +1,24 @@
+{
+  "name": "dungeon-level-generator",
+  "version": "1.0.0",
+  "description": "Procedural rooms-and-corridors dungeon generator (dependency-free ESM): rooms, L-shaped tunnels, start/exit rooms, spawn points.",
+  "type": "module",
+  "main": "lib/dungeon.js",
+  "exports": {
+    ".": "./lib/dungeon.js"
+  },
+  "scripts": {
+    "test": "node test/verify.js",
+    "demo": "node scripts/generate.js --seed=42",
+    "demo:json": "node scripts/generate.js --seed=42 --json"
+  },
+  "keywords": [
+    "roguelike",
+    "dungeon",
+    "procedural-generation",
+    "level-generator",
+    "rooms-and-corridors",
+    "game-dev"
+  ],
+  "license": "MIT"
+}
